@@ -1,0 +1,20 @@
+{
+ "tag": "D5sel_overlap0.2",
+ "weights": "runs\\T2\\ft_640_default_s0\\weights\\best.pt",
+ "imgsz": 640,
+ "mode": "full",
+ "overlap": 0.2,
+ "thr_from_val": 0.7,
+ "val": {
+  "thr": 0.7,
+  "P": 0.8070175438596491,
+  "R": 0.8363636363636363,
+  "F1": 0.8214285714285714,
+  "fp_per_image": 0.3548387096774194,
+  "AP50": 0.8672460367762329,
+  "mAP50_95": 0.5546827202351843,
+  "n_images": 155,
+  "n_gt": 275
+ },
+ "test": null
+}

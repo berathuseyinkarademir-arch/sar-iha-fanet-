@@ -1,0 +1,15 @@
+encoding,payload_B,header_B,total_B,total_KB,under_2KB,note
+binary_min+MAC,18,28,46,0.045,True,
+binary_min+MAC+LLC+IPv4+UDP,18,64,82,0.08,True,
+binary_min+MAC+LLC+IPv6+UDP,18,84,102,0.1,True,
+binary_seq+MAC,20,28,48,0.047,True,
+binary_seq+MAC+LLC+IPv4+UDP,20,64,84,0.082,True,
+binary_seq+MAC+LLC+IPv6+UDP,20,84,104,0.102,True,
+json_compact+MAC,71,28,99,0.097,True,
+json_compact+MAC+LLC+IPv4+UDP,71,64,135,0.132,True,
+json_compact+MAC+LLC+IPv6+UDP,71,84,155,0.151,True,
+json_verbose+MAC,110,28,138,0.135,True,
+json_verbose+MAC+LLC+IPv4+UDP,110,64,174,0.17,True,
+json_verbose+MAC+LLC+IPv6+UDP,110,84,194,0.189,True,
+json_verbose+IPv6+evidence_crop(noisy 96x96 JPEG q50),4433,84,4517,4.411,False,kanıt kesiti (v2) açık; gürültülü = en kötü durum
+json_verbose+IPv6+evidence_crop(smooth 96x96 JPEG q50),1081,84,1165,1.138,True,kanıt kesiti (v2) açık; düz = en iyi durum

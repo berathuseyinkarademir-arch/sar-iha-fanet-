@@ -1,0 +1,20 @@
+{
+ "tag": "D4sel_ft_640_default_s0",
+ "weights": "runs\\T2\\ft_640_default_s0\\weights\\best.pt",
+ "imgsz": 640,
+ "mode": "tiles",
+ "overlap": null,
+ "thr_from_val": 0.65,
+ "val": {
+  "thr": 0.65,
+  "P": 0.9340277777777778,
+  "R": 0.8819672131147541,
+  "F1": 0.9072512647554807,
+  "fp_per_image": 0.03653846153846154,
+  "AP50": 0.9502666304348742,
+  "mAP50_95": 0.6308705033733804,
+  "n_images": 520,
+  "n_gt": 305
+ },
+ "test": null
+}
