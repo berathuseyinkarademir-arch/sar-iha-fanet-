@@ -1,0 +1,9 @@
+{
+ "source": "measured:ft_best tiled full-image test (mean of seeds)",
+ "p_frame": 0.7398615232443125,
+ "fp_frame": 0.43234323432343236,
+ "n_seeds": 3,
+ "config": "640_default",
+ "overlap": 0.2,
+ "note": "p_frame=kişi başına tespit olasılığı (recall, val-eşiğinde); fp_frame=görüntü başına yanlış alarm (HERIDAL tam görüntü = 1 kare)"
+}

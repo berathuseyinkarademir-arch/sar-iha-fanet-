@@ -1,0 +1,12 @@
+{
+ "selected": [
+  0.6,
+  0.3,
+  0.1
+ ],
+ "order": [
+  "w_battery",
+  "w_progress",
+  "w_free_buffer"
+ ]
+}

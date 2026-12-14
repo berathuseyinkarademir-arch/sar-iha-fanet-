@@ -1,0 +1,64 @@
+{
+  "heridal": {
+    "train": {
+      "list_size": 1391,
+      "images_used": 1391,
+      "missing": 0,
+      "persons": 2617,
+      "box_height_px_median": 60.0,
+      "tiles_with_person": 2116,
+      "tiles_empty": 2607
+    },
+    "val": {
+      "list_size": 155,
+      "images_used": 155,
+      "missing": 0,
+      "persons": 275,
+      "box_height_px_median": 63.0,
+      "tiles_with_person": 229,
+      "tiles_empty": 291
+    },
+    "test": {
+      "list_size": 101,
+      "images_used": 101,
+      "missing": 0,
+      "persons": 337,
+      "box_height_px_median": 54.0,
+      "tiles_with_person": 288,
+      "tiles_empty": 289
+    }
+  },
+  "images": {
+    "train/HERIDAL": 4723,
+    "val/HERIDAL": 520,
+    "test/HERIDAL": 577,
+    "train/E-FPDS": 4808,
+    "train/INRIA": 632,
+    "val/E-FPDS": 1175,
+    "val/INRIA": 180,
+    "test/E-FPDS": 973,
+    "test/INRIA": 90
+  },
+  "boxes": {
+    "train/HERIDAL/cls0": 2816,
+    "val/HERIDAL/cls0": 305,
+    "test/HERIDAL/cls0": 355,
+    "train/E-FPDS/cls0": 1005,
+    "train/E-FPDS/cls1": 3867,
+    "train/INRIA/cls0": 1294,
+    "val/E-FPDS/cls1": 765,
+    "val/E-FPDS/cls0": 414,
+    "val/INRIA/cls0": 369,
+    "test/E-FPDS/cls1": 391,
+    "test/E-FPDS/cls0": 830,
+    "test/INRIA/cls0": 174
+  },
+  "empty": {
+    "train/HERIDAL": 2607,
+    "val/HERIDAL": 291,
+    "test/HERIDAL": 289,
+    "train/E-FPDS": 104,
+    "test/E-FPDS": 14
+  },
+  "skipped": {}
+}
