@@ -67,3 +67,16 @@ döşeme bindirmesi aynı şekilde seçilmiştir (`results/detector/D5_selection
 
 ## Sınırlar
 Ağ sonuçları simülasyondur; kanal modeli NS-3 değil, bu çalışma için yazılmış bir soyutlamadır.
+
+## Ek tanı ve doğrulama deneyleri (src/ek, results/ek)
+
+| Betik | Ne ölçer | Çıktı |
+|---|---|---|
+| `src/ek/exp_hoca.py m1` | Dedektörün tespit olasılığına duyarlılık (Tablo A12) | `hoca_m1.csv` |
+| `src/ek/exp_hoca.py m2`, `m2b` | Kare aralığına uyarlanan teyit kuralı (Tablo A13) | `hoca_m2.csv`, `hoca_m2b.csv` |
+| `src/ek/exp_hoca.py m3`, `m3b`, `m3k` | Merkezi videoda video hızı, bağ hızı ve tamponun ayrı etkisi (Tablo 8) | `hoca_m3*.csv` |
+| `src/ek/exp_hoca.py m4` | MPR'li OLSR (Tablo 12) | `hoca_m4.csv` |
+| `src/ek/exp_hoca.py m7` | Zamanında ve eninde sonunda teslim (Tablo A14) | `hoca_m7.csv` |
+| `src/ek/diag_aodv.py` | AODV teslimini kanal şiddetiyle artıran etken (Tablo A15) | `diag_aodv.csv` |
+| `src/ek/exp_dal_net.py run` | Dallanma yerleşimlerinde haberleşme başarımı (Tablo A16) | `dal_net.csv` |
+| `src/ek/fig4_uyarlamali.py` | Şekil 4 (uyarlamalı teyit eklenmiş) | `results/figures/fig4_uyarlamali.png` |
