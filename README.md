@@ -35,7 +35,7 @@ Ek hesaplar (benzetim koşusu değildir):
 
 | Komut | Çıktı | Açıklama |
 |---|---|---|
-| `python src/net_deploy.py` | `results/net/N5_branching.csv`: çoklu hedef dallanma geometrisi (makale Bölüm 5.8, Tablo A11) | 36 belirlenimci geometride gereken İHA sayısı; röle sayısı `ceil(max(d - 60, 0) / 360)`, dallanma düğümü küme ağırlık merkezinde |
+| `python src/net_deploy.py` | `results/net/N5_branching.csv`: çoklu hedef dallanma geometrisi (makale Bölüm 5.8, Tablo A15) | 36 belirlenimci geometride gereken İHA sayısı; röle sayısı `ceil(max(d - 60, 0) / 360)`, dallanma düğümü küme ağırlık merkezinde |
 | `python src/packet_size.py` | `results/N1_packet_size.csv`: koordinat paketi boyutu | Paket kodlamalarına göre bayt hesabı |
 
 `python src/run_experiments.py check` varsayılan ayarın `main.csv` ile aynı sonucu verdiğini denetler.
@@ -72,11 +72,12 @@ Ağ sonuçları simülasyondur; kanal modeli NS-3 değil, bu çalışma için ya
 
 | Betik | Ne ölçer | Çıktı |
 |---|---|---|
-| `src/ek/exp_hoca.py m1` | Dedektörün tespit olasılığına duyarlılık (Tablo A12) | `hoca_m1.csv` |
-| `src/ek/exp_hoca.py m2`, `m2b` | Kare aralığına uyarlanan teyit kuralı (Tablo A13) | `hoca_m2.csv`, `hoca_m2b.csv` |
+| `src/ek/exp_hoca.py m1` | Dedektörün tespit olasılığına duyarlılık (Tablo A3) | `hoca_m1.csv` |
+| `src/ek/exp_hoca.py m2`, `m2b` | Kare aralığına uyarlanan teyit kuralı (Tablo A6) | `hoca_m2.csv`, `hoca_m2b.csv` |
 | `src/ek/exp_hoca.py m3`, `m3b`, `m3k` | Merkezi videoda video hızı, bağ hızı ve tamponun ayrı etkisi (Tablo 8) | `hoca_m3*.csv` |
 | `src/ek/exp_hoca.py m4` | MPR'li OLSR (Tablo 12) | `hoca_m4.csv` |
-| `src/ek/exp_hoca.py m7` | Zamanında ve eninde sonunda teslim (Tablo A14) | `hoca_m7.csv` |
-| `src/ek/diag_aodv.py` | AODV teslimini kanal şiddetiyle artıran etken (Tablo A15) | `diag_aodv.csv` |
+| `src/ek/exp_hoca.py m7` | Zamanında ve eninde sonunda teslim (Tablo A9) | `hoca_m7.csv` |
+| `src/ek/diag_aodv.py` | AODV teslimini kanal şiddetiyle artıran etken (Tablo A14) | `diag_aodv.csv` |
 | `src/ek/exp_dal_net.py run` | Dallanma yerleşimlerinde haberleşme başarımı (Tablo A16) | `dal_net.csv` |
 | `src/ek/fig4_uyarlamali.py` | Şekil 4 (uyarlamalı teyit eklenmiş) | `results/figures/fig4_uyarlamali.png` |
+| `src/run_direct.py` | Doğrudan HERIDAL modelinin ölçülen profiliyle (`results/detector/D6_direct_s*_tiled.json`) ağ sonuçları (Bölüm 5.2) | `results/direct.csv` |
